@@ -1,0 +1,28 @@
+{
+  "name": "bookshelf-wallpaper",
+  "version": "1.0.0",
+  "description": "Turn the books you've read into a realistic bookshelf wallpaper, still or animated.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Jae Sum",
+  "homepage": "https://jaesum.github.io/bookshelf-wallpaper/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JaeSum/bookshelf-wallpaper.git"
+  },
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "prettier": "^3.10.2"
+  }
+}
